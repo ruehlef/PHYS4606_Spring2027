@@ -28,7 +28,7 @@ This repository contains the Jupyter and Mathematica notebooks for PHYS 4606. Th
 | [**11**](week-11/) | Complex analysis and Monte Carlo integration | Contour integrals and the residue theorem in Mathematica; random numbers, rejection sampling, the Metropolis algorithm, and Monte Carlo integration |
 | [**13**](week-13/) | Fourier series | Fourier coefficients and partial sums of the sawtooth wave |
 | [**Extras**](extras/) | Data analysis | Exploring a particle physics dataset with pandas, principal component analysis, and clustering |
-| [**Practice**](coding-practice/) | Coding practice | Solutions to the practice coding exercises for the midterm |
+| [**Practice**](coding-practice/) | Coding practice | Solutions to the practice coding exercises |
 
 Weeks without notebooks are pen-and-paper weeks; the folder numbers match the notebooks referenced in the syllabus.
 
@@ -83,24 +83,6 @@ The notebooks were last run with these versions:
 |:------:|:-----:|:-----:|:---:|:----:|:-----:|:----------:|:------:|:------------:|:-----------:|
 | 3.13 | 2.4 | 1.17 | 0.12 | 0.12 | 0.2 | 3.10 | 3.0 | 1.9 | 15.0 |
 
-## Repository structure
-
-```
-PHYS4606_Spring2027/
-├── week-01/          Introduction to Python and Mathematica
-├── week-02/          Tensors and automatic differentiation
-├── week-03/          Optimization, root finding, least squares (+ Homework 3 starter code)
-├── week-04/          Convolutional neural networks
-├── week-05/          Numerical ODE solvers and special functions
-├── week-07/          Boundary value problems and PDEs
-├── week-11/          Complex analysis and Monte Carlo integration
-├── week-13/          Fourier series
-├── extras/           Data analysis example (with the dataset Zee.csv)
-├── coding-practice/  Practice coding exercises for the midterm
-└── requirements.txt  Python packages
-```
-
-Each folder has its own README with a short summary of the notebooks.
 
 ## License
 
