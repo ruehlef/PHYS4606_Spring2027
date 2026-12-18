@@ -38,6 +38,22 @@ Weeks without notebooks are pen-and-paper weeks; the folder numbers match the no
 
 Northeastern students get a free Mathematica license. To install it, follow [these instructions](https://service.northeastern.edu/tech?id=kb_article_view&sysparm_article=KB0012562&sys_kb_id=ff8b3ef6874771d43b170e96cebb3518&spa=1).
 
+### VS Code and Claude Code
+
+[VS Code](https://code.visualstudio.com/) is a free code editor for Windows, macOS, and Linux. [Download it here](https://code.visualstudio.com/download). Besides editing code, it can run the Jupyter notebooks of this course directly, as an alternative to JupyterLab.
+
+Claude Code is an AI coding assistant that runs inside VS Code. To add it:
+
+1. In VS Code, open the Extensions view (<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> on macOS, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> on Windows and Linux).
+2. Search for **Claude Code** and install **Claude Code for VS Code** by Anthropic ([Marketplace page](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code)). The extension brings everything it needs; there is nothing else to install.
+3. Open any file and click the Claude icon (an orange starburst) at the top right of the editor.
+4. When asked to sign in, choose **Claude.ai subscription** and log in with your Northeastern account in the browser window that opens. Your Northeastern Claude subscription covers Claude Code.
+
+> [!TIP]
+> Claude Code can do the Python setup below for you. Open the folder of this repository in VS Code (*File > Open Folder*), open Claude Code, and ask, for example: *"Set up a Python 3.13 virtual environment for this repository as described in the README, install the packages from requirements.txt, and make the environment available as a Jupyter kernel in VS Code."*
+
+Claude Code is a great help with installing software, fixing errors, and understanding code. For homework, the AI policy in the syllabus applies.
+
 ### Python
 
 We recommend Python 3.13 in a virtual environment. Open a terminal in the folder of this repository and run:
@@ -74,15 +90,6 @@ jupyter lab
 You only need to create the environment and install the packages once. Afterwards, activate the environment (second line) and start `jupyter lab` whenever you want to work on the notebooks.
 
 **No installation:** every Python notebook also opens in [Google Colab](https://colab.research.google.com/) (requires a Google account). Use the *Open in Colab* buttons in the week folders.
-
-### Tested versions
-
-The notebooks were last run with these versions:
-
-| Python | NumPy | SciPy | JAX | Flax | Optax | Matplotlib | pandas | scikit-learn | Mathematica |
-|:------:|:-----:|:-----:|:---:|:----:|:-----:|:----------:|:------:|:------------:|:-----------:|
-| 3.13 | 2.4 | 1.17 | 0.12 | 0.12 | 0.2 | 3.10 | 3.0 | 1.9 | 15.0 |
-
 
 ## License
 
